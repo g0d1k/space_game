@@ -67,33 +67,6 @@ class SpaceGame:
             ("Neptune", "#6081FF", 28, 550, 0.003),
         ]
 
-        # for name, color, size, dist, speed in planet_data:
-        #     ring_id = None
-        #     moon_id = None
-        #     land_id = None
-        #     if name == "Saturn":
-        #         ring_id = self.canvas.create_oval(0, 0, 0, 0, outline="#99855C", width=6)
-        #     if name == "Earth":
-        #         moon_id = self.canvas.create_oval(0, 0, 8, 8, fill="#DDDDDD", outline="white")
-            
-        #     obj = self.canvas.create_oval(0, 0, size*2, size*2, fill=color, outline="white", width=2)
-        #     label = self.canvas.create_text(0, 0, text="", fill="white", font=("Comic Sans MS", 20, "bold"))
-            
-        #     self.planets.append({
-        #         "id": obj, 
-        #         "ring_id": ring_id,
-        #         "moon_id": moon_id,
-        #         "land_id": land_id,
-        #         "label": label, 
-        #         "name": name, 
-        #         "dist": dist, 
-        #         "angle": 0,
-        #         "speed": speed, 
-        #         "original_speed": speed,
-        #         "base_size": size,
-        #         "current_size": size
-        #     })
-
         for name, color, size, dist, speed in planet_data:
             ring_id = None
             moon_id = None
